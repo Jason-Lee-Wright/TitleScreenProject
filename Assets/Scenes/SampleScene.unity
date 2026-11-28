@@ -840,13 +840,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 410087039}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.3830405, y: 0.17775306, z: -0.083203875, w: 0.9026411}
+  m_LocalRotation: {x: 0.36747575, y: 0.30326667, z: -0.1363903, w: 0.8685555}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 46.143, y: 21.787, z: -1.161}
+  m_LocalEulerAnglesHint: {x: 46.143, y: 38, z: -1.161}
 --- !u!114 &410087042
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1206,9 +1206,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4de45472f7f8fce4189fd0084e6a67a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonSpriteChanger
-  defaultSprite: {fileID: 2062745478, guid: 44b8dd38d8a5c6f45a51d309ea09293b, type: 3}
-  hoverSprite: {fileID: 321486623, guid: 44b8dd38d8a5c6f45a51d309ea09293b, type: 3}
-  clickSprite: {fileID: 2062745478, guid: 44b8dd38d8a5c6f45a51d309ea09293b, type: 3}
+  defaultSprite: {fileID: 1796262493, guid: a028f4b0ad9550f4bb232eed8073da48, type: 3}
+  hoverSprite: {fileID: -1335464525, guid: a028f4b0ad9550f4bb232eed8073da48, type: 3}
+  clickSprite: {fileID: 1796262493, guid: a028f4b0ad9550f4bb232eed8073da48, type: 3}
   clickSpriteDuration: 0.5
   clickSound: {fileID: 8300000, guid: 92069f689f65a59499d4357547e999f9, type: 3}
   ImageFadeMat: {fileID: 2100000, guid: f2769970b104a274c991b54e34d86648, type: 2}
@@ -1232,7 +1232,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2062745478, guid: 44b8dd38d8a5c6f45a51d309ea09293b, type: 3}
+  m_Sprite: {fileID: 1796262493, guid: a028f4b0ad9550f4bb232eed8073da48, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -1473,7 +1473,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -1261.1, y: -0.10266113}
+  m_AnchoredPosition: {x: -1261.1001, y: -0.10253906}
   m_SizeDelta: {x: 624.462, y: 624.455}
   m_Pivot: {x: 1, y: 1}
 --- !u!114 &1380341280
@@ -1662,7 +1662,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 7}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 193, y: -203}
+  m_AnchoredPosition: {x: 201.8, y: -200.2}
   m_SizeDelta: {x: 306.5813, y: 160.7901}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1556656087
@@ -1677,9 +1677,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4de45472f7f8fce4189fd0084e6a67a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonSpriteChanger
-  defaultSprite: {fileID: -1655787311, guid: 44b8dd38d8a5c6f45a51d309ea09293b, type: 3}
-  hoverSprite: {fileID: -1083319984, guid: 44b8dd38d8a5c6f45a51d309ea09293b, type: 3}
-  clickSprite: {fileID: -1655787311, guid: 44b8dd38d8a5c6f45a51d309ea09293b, type: 3}
+  defaultSprite: {fileID: -591374556, guid: a028f4b0ad9550f4bb232eed8073da48, type: 3}
+  hoverSprite: {fileID: 2116658050, guid: a028f4b0ad9550f4bb232eed8073da48, type: 3}
+  clickSprite: {fileID: -591374556, guid: a028f4b0ad9550f4bb232eed8073da48, type: 3}
   clickSpriteDuration: 0.5
   clickSound: {fileID: 8300000, guid: 92069f689f65a59499d4357547e999f9, type: 3}
   ImageFadeMat: {fileID: 2100000, guid: d6a48b29f4441b24a9eba053936d3a21, type: 2}
@@ -1703,7 +1703,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1655787311, guid: 44b8dd38d8a5c6f45a51d309ea09293b, type: 3}
+  m_Sprite: {fileID: -591374556, guid: a028f4b0ad9550f4bb232eed8073da48, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -2536,9 +2536,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4de45472f7f8fce4189fd0084e6a67a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonSpriteChanger
-  defaultSprite: {fileID: 1157793724, guid: 44b8dd38d8a5c6f45a51d309ea09293b, type: 3}
-  hoverSprite: {fileID: -1045498236, guid: 44b8dd38d8a5c6f45a51d309ea09293b, type: 3}
-  clickSprite: {fileID: 1157793724, guid: 44b8dd38d8a5c6f45a51d309ea09293b, type: 3}
+  defaultSprite: {fileID: 10247449, guid: a028f4b0ad9550f4bb232eed8073da48, type: 3}
+  hoverSprite: {fileID: -591374556, guid: a028f4b0ad9550f4bb232eed8073da48, type: 3}
+  clickSprite: {fileID: 10247449, guid: a028f4b0ad9550f4bb232eed8073da48, type: 3}
   clickSpriteDuration: 0.5
   clickSound: {fileID: 8300000, guid: 92069f689f65a59499d4357547e999f9, type: 3}
   ImageFadeMat: {fileID: 2100000, guid: ce866931fdd0f304392f8faffd369478, type: 2}
@@ -2562,7 +2562,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1157793724, guid: 44b8dd38d8a5c6f45a51d309ea09293b, type: 3}
+  m_Sprite: {fileID: 10247449, guid: a028f4b0ad9550f4bb232eed8073da48, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -3542,7 +3542,7 @@ Transform:
   m_GameObject: {fileID: 1305314486178164038}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -10.505246, y: -5.814627, z: -21.712685}
+  m_LocalPosition: {x: -11.76, y: -5.96, z: -21.712685}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

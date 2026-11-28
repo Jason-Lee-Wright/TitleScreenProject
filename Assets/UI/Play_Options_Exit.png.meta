@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 44b8dd38d8a5c6f45a51d309ea09293b
+guid: a028f4b0ad9550f4bb232eed8073da48
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -110,11 +110,11 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Play_Options_Exit 1_17
+      name: Play_Options_Exit_16
       rect:
         serializedVersion: 2
         x: 17
-        y: 378
+        y: 377
         width: 253
         height: 245
       alignment: 0
@@ -125,14 +125,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a79c7a465194d654b9b8e1734ed305ce
-      internalID: -1045498236
+      spriteID: 685246c5a648d5d4fbc7be9261e8424a
+      internalID: -1266434951
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Play_Options_Exit 1_18
+      name: Play_Options_Exit_17
       rect:
         serializedVersion: 2
         x: 283
@@ -147,36 +147,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: db27fffcb8aa03148b662b7baff55eea
-      internalID: -1083319984
+      spriteID: 4567258f381f68a4dba3deb3c6a2b643
+      internalID: 2116658050
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Play_Options_Exit 1_19
-      rect:
-        serializedVersion: 2
-        x: 765
-        y: 405
-        width: 11
-        height: 20
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: afc3c4c4fe2d753429facd543a80a3d4
-      internalID: 530202508
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Play_Options_Exit 1_20
+      name: Play_Options_Exit_19
       rect:
         serializedVersion: 2
         x: 784
@@ -191,74 +169,74 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 045e757f7ebaf3c41a5e71b7d84f4f61
-      internalID: 321486623
+      spriteID: 007dd9e2ecb1414449ed0dc39c633532
+      internalID: -1335464525
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Play_Options_Exit 1_0
+      name: Play_Options_Exit_0
       rect:
         serializedVersion: 2
-        x: 17
-        y: 723
+        x: 22
+        y: 721
         width: 253
         height: 245
-      alignment: 9
-      pivot: {x: 0.5216737, y: 0.5127897}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5f48d23213b2a2340ae83772c5c4cf84
-      internalID: 1157793724
+      spriteID: cfc9a827fbc181a4cb3a004e6768d809
+      internalID: 10247449
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Play_Options_Exit 1_1
+      name: Play_Options_Exit_1
       rect:
         serializedVersion: 2
-        x: 283
-        y: 719
+        x: 288
+        y: 721
         width: 484
         height: 268
-      alignment: 9
-      pivot: {x: 0.50708073, y: 0.50426245}
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bf78a1f97701c234797fe58e269157f8
-      internalID: -1655787311
+      spriteID: 1ae0fad3fcf2cea4b83d4e2d914fcf92
+      internalID: -591374556
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Play_Options_Exit 1_2
+      name: Play_Options_Exit_2
       rect:
         serializedVersion: 2
         x: 784
-        y: 731
+        y: 732
         width: 240
         height: 260
       alignment: 9
-      pivot: {x: 0.5190394, y: 0.5}
+      pivot: {x: 0.52151614, y: 0.49999976}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f14bd4a3dd6907d43b0917f57095a46d
-      internalID: 2062745478
+      spriteID: 484c860723728814392fd733462e3745
+      internalID: 1796262493
       vertices: []
       indices: 
       edges: []
@@ -267,7 +245,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: ce137ee04ecc67642aab438c2f240dfb
+    spriteID: e9064b47ba5887e48ad286179c044f86
     internalID: 0
     vertices: []
     indices: 
@@ -279,27 +257,26 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Play_Options_Exit 1_0: 1157793724
-      Play_Options_Exit 1_1: -1655787311
-      Play_Options_Exit 1_10: -276921466
-      Play_Options_Exit 1_11: 1122296049
-      Play_Options_Exit 1_12: 2119357802
-      Play_Options_Exit 1_13: 60383637
-      Play_Options_Exit 1_14: -1203710308
-      Play_Options_Exit 1_15: 228994903
-      Play_Options_Exit 1_16: 1077181514
-      Play_Options_Exit 1_17: -1045498236
-      Play_Options_Exit 1_18: -1083319984
-      Play_Options_Exit 1_19: 530202508
-      Play_Options_Exit 1_2: 2062745478
-      Play_Options_Exit 1_20: 321486623
-      Play_Options_Exit 1_3: 2035454573
-      Play_Options_Exit 1_4: 1601609260
-      Play_Options_Exit 1_5: 2099347519
-      Play_Options_Exit 1_6: 1124997861
-      Play_Options_Exit 1_7: 1235256217
-      Play_Options_Exit 1_8: -509057413
-      Play_Options_Exit 1_9: -772339955
+      Play_Options_Exit_0: 10247449
+      Play_Options_Exit_1: -591374556
+      Play_Options_Exit_10: 2087424438
+      Play_Options_Exit_11: -1204739566
+      Play_Options_Exit_12: 1418520094
+      Play_Options_Exit_13: 996962213
+      Play_Options_Exit_14: 776464541
+      Play_Options_Exit_15: -950233594
+      Play_Options_Exit_16: -1266434951
+      Play_Options_Exit_17: 2116658050
+      Play_Options_Exit_18: 1805086208
+      Play_Options_Exit_19: -1335464525
+      Play_Options_Exit_2: 1796262493
+      Play_Options_Exit_3: -1785688888
+      Play_Options_Exit_4: 1039975893
+      Play_Options_Exit_5: -749793664
+      Play_Options_Exit_6: -1960859342
+      Play_Options_Exit_7: 182618131
+      Play_Options_Exit_8: -1358116013
+      Play_Options_Exit_9: 347188992
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
