@@ -24,7 +24,7 @@ public class ButtonLogic : MonoBehaviour
             optionsmenu.SetActive(false);
         }
 
-        Cursor.SetCursor(CursorImage, Vector2.zero, CursorMode.Auto);
+        //Cursor.SetCursor(CursorImage, Vector2.zero, CursorMode.Auto);
     }
 
     public void BPlay()
