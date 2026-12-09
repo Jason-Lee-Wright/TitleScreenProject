@@ -384,6 +384,7 @@ MonoBehaviour:
   - {fileID: 2019467274}
   VolSlideUI: {fileID: 113308333}
   VolSlideMusic: {fileID: 1689198562}
+  CursorImage: {fileID: 2800000, guid: 827ca17427844324387939d97a1e3bae, type: 3}
 --- !u!1 &242691105
 GameObject:
   m_ObjectHideFlags: 0

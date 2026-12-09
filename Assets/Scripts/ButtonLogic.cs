@@ -13,6 +13,7 @@ public class ButtonLogic : MonoBehaviour
     public List<AudioSource> audioSourcesMusic;
     public Slider VolSlideUI;
     public Slider VolSlideMusic;
+    public Texture2D CursorImage;
 
     private void Awake()
     {
@@ -23,6 +24,7 @@ public class ButtonLogic : MonoBehaviour
             optionsmenu.SetActive(false);
         }
 
+        Cursor.SetCursor(CursorImage, Vector2.zero, CursorMode.Auto);
     }
 
     public void BPlay()
